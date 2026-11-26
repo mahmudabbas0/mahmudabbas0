@@ -24,6 +24,8 @@ I'm a developer with interests in frontend development, AI, and computer vision.
 
 | Project | Overview |
 | :--- | :--- |
+| [Hesabati](https://github.com/mahmudabbas0/portfolio#hesabati) | Android app for cash registers, currency exchange, and remittances. Built with Flutter and Supabase. |
+| [SCSN Studio](https://github.com/mahmudabbas0/portfolio#scsn-studio) | Native C++20 Windows document editor with physical scanning via WIA and a virtual TWAIN scanner. |
 | [Sign Language Recognition](https://github.com/mahmudabbas0/multi-Sign-Language-Recognition) | A sign language recognition project. [Watch the demo](https://www.youtube.com/shorts/4qKwc0sNxDc). |
 | [License Plate Detection](https://github.com/mahmudabbas0/Plate-Detection) | Detects Russian license plates in a webcam feed with Python and OpenCV, with an option to save detected regions. |
 | [Laravel + React](https://github.com/mahmudabbas0/laravel-react-Full-stack) | A full-stack web development project combining Laravel and React. |
